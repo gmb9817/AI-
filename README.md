@@ -6,3 +6,4 @@
 | 강의 | 주제 | Colab |
 |---|---|---|
 | 1강 | NumPy 배열 사고법 (shape, 인덱싱, axis, 브로드캐스팅, 벡터화) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/lessons/01_numpy.ipynb) |
+| 2강 | Pandas로 표 데이터 다루기 (DataFrame 구조, loc/iloc, index 정렬, 결측치, groupby, 모델 입력 만들기) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/lessons/02_pandas.ipynb) |
