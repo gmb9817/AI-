@@ -32,3 +32,4 @@
 | 강의 | 주제 | Colab |
 |---|---|---|
 | 15강 | PyTorch 기초 (텐서와 NumPy, dtype·device, 자동 미분, 기울기 누적·no_grad·detach, autograd 선형 회귀, nn.Module·손실·옵티마이저 학습 루프, Dataset·DataLoader 미니배치, 저장과 재현성) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/15_pytorch_basics.ipynb) |
+| 16강 | 퍼셉트론·XOR·활성화 함수·손실 함수(로짓, CE)·경사하강법(배치/미니배치/SGD)·첫 MLP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/16_perceptron_loss_gd.ipynb) |
