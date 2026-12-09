@@ -3,7 +3,9 @@
 [KOAI 실라버스](https://kitpa.org/koai/syllabus)(IOAI 2027 기준)를 순서대로 공부하는 강의 노트북 모음이에요.
 각 노트북은 강의 + 실행 예제 + 자동 채점 연습 문제로 구성돼 있어요. 맨 위 준비 셀부터 실행하세요.
 
+## 1부 · 도구 (`part1_tools/`)
+
 | 강의 | 주제 | Colab |
 |---|---|---|
-| 1강 | NumPy 배열 사고법 (shape, 인덱싱, axis, 브로드캐스팅, 벡터화) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/lessons/01_numpy.ipynb) |
-| 2강 | Pandas로 표 데이터 다루기 (DataFrame 구조, loc/iloc, index 정렬, 결측치, groupby, 모델 입력 만들기) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/lessons/02_pandas.ipynb) |
+| 1강 | NumPy 배열 사고법 (shape, 인덱싱, axis, 브로드캐스팅, 벡터화) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part1_tools/01_numpy.ipynb) |
+| 2강 | Pandas로 표 데이터 다루기 (DataFrame 구조, loc/iloc, index 정렬, 결측치, groupby, 모델 입력 만들기) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part1_tools/02_pandas.ipynb) |
