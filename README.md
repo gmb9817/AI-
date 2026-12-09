@@ -11,3 +11,9 @@
 | 2강 | Pandas로 표 데이터 다루기 (DataFrame 구조, loc/iloc, index 정렬, 결측치, groupby, 모델 입력 만들기) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part1_tools/02_pandas.ipynb) |
 | 3강 | Matplotlib과 Seaborn으로 데이터 시각화하기 (Figure/Axes 구조, 그래프 고르기, 학습 곡선, 분포·관계·비교, 히트맵) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part1_tools/03_visualization.ipynb) |
 | 4강 | Linux, Jupyter, Git, SSH, GPU: AI 개발 환경 다루기 (경로·파일·권한·grep, 프로세스와 nvidia-smi, 커널과 실행 순서, Git 세 구역과 되돌리기, SSH 키) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part1_tools/04_dev_environment.ipynb) |
+
+## 2부 · 고전 머신러닝 (`part2_classic_ml/`)
+
+| 강의 | 주제 | Colab |
+|---|---|---|
+| 5강 | 머신러닝 첫걸음 (회귀와 분류, 학습·검증·테스트 분할, 과소·과대적합, scikit-learn 흐름, 데이터 누수, 평가 지표 기초) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/05_ml_basics.ipynb) |
