@@ -17,3 +17,4 @@
 | 강의 | 주제 | Colab |
 |---|---|---|
 | 5강 | 머신러닝 첫걸음 (회귀와 분류, 학습·검증·테스트 분할, 과소·과대적합, scikit-learn 흐름, 데이터 누수, 평가 지표 기초) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/05_ml_basics.ipynb) |
+| 6강 | 선형 회귀 (MSE 손실, 식으로 풀기·정규방정식, 경사하강법, 학습률, 특성 스케일링, 계수 해석, 잔차 분석) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/06_linear_regression.ipynb) |
