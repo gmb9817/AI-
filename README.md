@@ -66,3 +66,4 @@
 |---|---|---|
 | 33강 | 에이전트·환경·보상, Gymnasium API, MDP, 리턴과 할인, V·Q와 벨만 방정식, 정책 평가·가치 반복·정책 반복(FrozenLake), 밴딧 ε-탐욕·UCB | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part6_rl/33_rl_basics.ipynb) |
 | 34강 | TD 학습, Q-learning(FrozenLake), SARSA vs Q-learning(절벽 걷기), DQN(리플레이 버퍼·타깃 네트워크, CartPole), Double DQN | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part6_rl/34_q_learning_dqn.ipynb) |
+| 35강 | 정책 기반 방법, 로그 미분 트릭과 정책 경사, REINFORCE(CartPole), 베이스라인과 분산, 액터-크리틱·PPO 개요 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part6_rl/35_reinforce_policy_gradient.ipynb) |
