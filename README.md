@@ -46,3 +46,4 @@
 | 강의 | 주제 | Colab |
 |---|---|---|
 | 24강 | 이미지 텐서 (B,C,H,W)·MLP의 한계(픽셀 섞기 실험)·합성곱 직접 구현과 소벨 필터·패딩/스트라이드/출력 크기·채널·풀링과 수용 영역·CNN vs MLP 위치 강건성·필터와 특성 맵 시각화·1×1/깊이별 합성곱 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part4_vision/24_cnn.ipynb) |
+| 25강 | CIFAR-10, 채널 정규화, 데이터 증강, 잔차 블록·ResNet, 사전 학습 ResNet18 파인튜닝, TTA·mixup·레이블 스무딩 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part4_vision/25_classification_resnet_augmentation.ipynb) |
