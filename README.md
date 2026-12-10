@@ -56,3 +56,4 @@
 | 강의 | 주제 | Colab |
 |---|---|---|
 | 29강 | 글자·단어·서브워드, BPE 직접 구현, WordPiece·바이트 BPE·특수 토큰·어텐션 마스크, NSMC TF-IDF 기준선, BERT MLM, 한국어 BERT 파인튜닝 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/29_tokenization_bert.ipynb) |
+| 30강 | 퍼플렉서티, 바이그램, RNN·LSTM 글자 언어 모델, 탐욕·빔·온도·top-k·top-p 디코딩, GPT-2 generate, 트랜스포머 Seq2Seq(숫자 한글 읽기), 번역 모델 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/30_language_model_decoding_seq2seq.ipynb) |
