@@ -40,3 +40,9 @@
 | 21강 | 부드러운 사전 조회(Q·K·V)·스케일드 닷 프로덕트와 √d·셀프/크로스 어텐션·패딩/인과 마스크·멀티헤드·위치 정보·부정어 문제 실험 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/21_attention.ipynb) |
 | 22강 | 세 가족(인코더/디코더/인코더-디코더)·Pre-LN 블록(잔차, 층 정규화, FFN)·사인 위치 인코딩·[CLS] 분류·다음 토큰 예측으로 작은 GPT 학습·탐욕/온도/top-k 생성·파라미터 세기 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/22_transformer.ipynb) |
 | 23강 | 사전 학습과 전이 학습·특성 추출 vs 일부/전체 파인튜닝·파국적 망각·PEFT 개요·LoRA 직접 구현과 병합·transformers+peft 실전 코드 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/23_finetuning_peft_lora.ipynb) |
+
+## 4부 · 컴퓨터 비전 (`part4_vision/`)
+
+| 강의 | 주제 | Colab |
+|---|---|---|
+| 24강 | 이미지 텐서 (B,C,H,W)·MLP의 한계(픽셀 섞기 실험)·합성곱 직접 구현과 소벨 필터·패딩/스트라이드/출력 크기·채널·풀링과 수용 영역·CNN vs MLP 위치 강건성·필터와 특성 맵 시각화·1×1/깊이별 합성곱 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part4_vision/24_cnn.ipynb) |
