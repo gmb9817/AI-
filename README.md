@@ -59,3 +59,9 @@
 | 30강 | 퍼플렉서티, 바이그램, RNN·LSTM 글자 언어 모델, 탐욕·빔·온도·top-k·top-p 디코딩, GPT-2 generate, 트랜스포머 Seq2Seq(숫자 한글 읽기), 번역 모델 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/30_language_model_decoding_seq2seq.ipynb) |
 | 31강 | LLM 학습 단계, 대화 템플릿, 프롬프트 설계, 제로샷·퓨샷과 로그 확률 분류, 단계적 추론, 문장 임베딩 검색, RAG, JSON 출력 파싱 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/31_llm_usage.ipynb) |
 | 32강 | 샘플링·나이퀴스트, 푸리에 변환, STFT 직접 구현, 멜 필터뱅크·로그 멜·MFCC, FSDD 숫자 음성 분류(SVM·CNN), 화자 누수, SpecAugment, Whisper 음성 인식 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/32_audio.ipynb) |
+
+## 6부 · 강화 학습 (`part6_rl/`)
+
+| 강의 | 주제 | Colab |
+|---|---|---|
+| 33강 | 에이전트·환경·보상, Gymnasium API, MDP, 리턴과 할인, V·Q와 벨만 방정식, 정책 평가·가치 반복·정책 반복(FrozenLake), 밴딧 ε-탐욕·UCB | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part6_rl/33_rl_basics.ipynb) |
