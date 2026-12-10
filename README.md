@@ -50,3 +50,9 @@
 | 26강 | 상자 형식·IoU, 분류+상자 회귀 탐지기, NMS, AP·mAP, 사전 학습 Faster R-CNN, U-Net·mIoU, DeepLabV3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part4_vision/26_detection_segmentation.ipynb) |
 | 27강 | 자기 지도 학습 개요, SimCLR·NT-Xent 직접 구현, 선형 탐침, CLIP 손실, 사전 학습 CLIP 제로샷·프롬프트 앙상블·텍스트 검색 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part4_vision/27_self_supervised_clip.ipynb) |
 | 28강 | 생성 모델 개요, 2D·DCGAN 학습, 잠재 공간 보간, 디퓨전 앞 과정·잡음 예측·DDPM 샘플링, 분류기 없는 가이던스 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part4_vision/28_gan_diffusion.ipynb) |
+
+## 5부 · 자연어 처리와 오디오 (`part5_nlp_audio/`)
+
+| 강의 | 주제 | Colab |
+|---|---|---|
+| 29강 | 글자·단어·서브워드, BPE 직접 구현, WordPiece·바이트 BPE·특수 토큰·어텐션 마스크, NSMC TF-IDF 기준선, BERT MLM, 한국어 BERT 파인튜닝 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/29_tokenization_bert.ipynb) |
