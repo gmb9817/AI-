@@ -1,7 +1,16 @@
 # KOAI 실라버스 AI 공부
 
 [KOAI 실라버스](https://kitpa.org/koai/syllabus)(IOAI 2027 기준)를 순서대로 공부하는 강의 노트북 모음이에요.
-각 노트북은 강의 + 실행 예제 + 자동 채점 연습 문제로 구성돼 있어요. 맨 위 준비 셀부터 실행하세요.
+각 강의에는 풀이 과정을 따라가는 설명과 실행 예제, **4지선다형 2문항**, 기존 **코딩·개념 연습 6문항**이 있어요. 35강에서 선택형 70문항과 연습 210문항을 풀 수 있어요.
+
+## 노트북으로 공부하는 법
+
+1. 맨 위 준비 셀을 먼저 실행하세요. 본문 예제는 나타난 위젯에서 **예제 실행**을 눌러야 실제 계산이 진행돼요. 뒤에서 앞의 변수를 쓰는 강의는 순서대로 진행하세요.
+2. 본문 중간의 계산을 손으로 따라가며 출력값을 먼저 예상해 보세요. **PRIMM** 탭에서 예제의 조건을 바꾸어 다시 확인할 수 있어요.
+3. 코딩 연습 바로 앞의 **KOAI 유형 연습**에서 답을 하나씩 고르세요. 채점 셀의 두 숫자를 1~4로 바꾸고 실행하면 결과가 나와요. 오답은 다시 풀고 각 문항의 **정답과 해설 보기**를 펼쳐 확인하세요.
+4. 마지막 연습에서는 직접 코드를 작성하고 아래 채점 셀을 실행하세요. 한 장 요약으로 다시 점검하면 돼요.
+
+선택형은 KOAI 2026 예시문항의 형식을 참고해 각 강의에 맞춰 새로 만든 연습문제예요. 33~35강은 2027 개정 범위의 강화학습을 같은 형식으로 다룹니다.
 
 ## 1부 · 도구 (`part1_tools/`)
 
@@ -24,7 +33,7 @@
 | 10강 | 서포트 벡터 머신 (최대 마진, 서포트 벡터, 소프트 마진과 C, 힌지 손실, 경사하강법 구현, 커널 트릭, RBF 커널과 γ) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/10_svm.ipynb) |
 | 11강 | 앙상블 (다수결의 조건, 편향과 분산, 부트스트랩·배깅·OOB, 랜덤 포레스트, AdaBoost, 그래디언트 부스팅, 조기 종료, 보팅·스태킹) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/11_ensembles.ipynb) |
 | 12강 | 교차 검증, 하이퍼파라미터 튜닝, 전처리 (K-겹·층화·그룹·시계열 분할, 그리드·랜덤 서치, 튜닝 점수의 낙관, 결측치, 범주 인코딩, 스케일링, ColumnTransformer·Pipeline, CV 누수, 피처 엔지니어링) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/12_cv_tuning_preprocessing.ipynb) |
-| 13강 | 군집 (비지도 학습, K-평균 구현, 관성과 초기화, 엘보·실루엣, K-평균의 한계, 계층적 군집, DBSCAN, 가우시안 혼합, ARI) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/13_clustering.ipynb) |
+| 13강 | 군집 (비지도 학습, K-평균 구현, 관성과 초기화, 엘보·실루엣, K-평균의 한계, 계층적 군집, DBSCAN, 스펙트럼 군집, 가우시안 혼합, ARI) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/13_clustering.ipynb) |
 | 14강 | 차원 축소: PCA, t-SNE, UMAP (분산 최대 방향, 공분산 고유벡터로 구현, 설명된 분산 비율, 압축과 복원, 스케일링 주의, 전처리로 쓰기, t-SNE·UMAP 지도 읽는 법) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part2_classic_ml/14_dimensionality_reduction.ipynb) |
 
 ## 3부 · 딥러닝 (`part3_deep_learning/`)
@@ -38,7 +47,7 @@
 | 19강 | SGD의 약점·모멘텀·RMSProp/Adam·학습률 스케줄·Xavier/He 초기화·배치/층 정규화·드롭아웃·가중치 감쇠(AdamW)·기울기 클리핑 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/19_optim_init_norm_regularization.ipynb) |
 | 20강 | 원-핫 vs 임베딩·nn.Embedding과 패딩·마스크 평균/최대 풀링·임베딩+풀링 분류기·코사인 유사도·오토인코더(PCA 비교, 병목, 디노이징, 이상 탐지) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/20_embedding_pooling_autoencoder.ipynb) |
 | 21강 | 부드러운 사전 조회(Q·K·V)·스케일드 닷 프로덕트와 √d·셀프/크로스 어텐션·패딩/인과 마스크·멀티헤드·위치 정보·부정어 문제 실험 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/21_attention.ipynb) |
-| 22강 | 세 가족(인코더/디코더/인코더-디코더)·Pre-LN 블록(잔차, 층 정규화, FFN)·사인 위치 인코딩·[CLS] 분류·다음 토큰 예측으로 작은 GPT 학습·탐욕/온도/top-k 생성·파라미터 세기 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/22_transformer.ipynb) |
+| 22강 | 세 가족(인코더/디코더/인코더-디코더)·Pre-LN 블록(잔차, 층 정규화, FFN)·사인 위치 인코딩·[CLS] 분류·ViT 패치와 토큰·다음 토큰 예측으로 작은 GPT 학습·탐욕/온도/top-k 생성·파라미터 세기 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/22_transformer.ipynb) |
 | 23강 | 사전 학습과 전이 학습·특성 추출 vs 일부/전체 파인튜닝·파국적 망각·PEFT 개요·LoRA 직접 구현과 병합·transformers+peft 실전 코드 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part3_deep_learning/23_finetuning_peft_lora.ipynb) |
 
 ## 4부 · 컴퓨터 비전 (`part4_vision/`)
@@ -58,7 +67,7 @@
 | 29강 | 글자·단어·서브워드, BPE 직접 구현, WordPiece·바이트 BPE·특수 토큰·어텐션 마스크, NSMC TF-IDF 기준선, BERT MLM, 한국어 BERT 파인튜닝 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/29_tokenization_bert.ipynb) |
 | 30강 | 퍼플렉서티, 바이그램, RNN·LSTM 글자 언어 모델, 탐욕·빔·온도·top-k·top-p 디코딩, GPT-2 generate, 트랜스포머 Seq2Seq(숫자 한글 읽기), 번역 모델 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/30_language_model_decoding_seq2seq.ipynb) |
 | 31강 | LLM 학습 단계, 대화 템플릿, 프롬프트 설계, 제로샷·퓨샷과 로그 확률 분류, 단계적 추론, 문장 임베딩 검색, RAG, JSON 출력 파싱 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/31_llm_usage.ipynb) |
-| 32강 | 샘플링·나이퀴스트, 푸리에 변환, STFT 직접 구현, 멜 필터뱅크·로그 멜·MFCC, FSDD 숫자 음성 분류(SVM·CNN), 화자 누수, SpecAugment, Whisper 음성 인식 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/32_audio.ipynb) |
+| 32강 | 샘플링·나이퀴스트, 푸리에 변환, STFT 직접 구현, 멜 필터뱅크·로그 멜·MFCC, FSDD 숫자 음성 분류(SVM·CNN), 화자 누수, SpecAugment, Whisper 음성 인식, HuBERT 표현과 풀링 원리 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gmb9817/AI-/blob/main/part5_nlp_audio/32_audio.ipynb) |
 
 ## 6부 · 강화 학습 (`part6_rl/`)
 
